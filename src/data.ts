@@ -67,7 +67,7 @@ export const PROGRAMS: ProgramItem[] = [
   {
     id: "prog-02",
     numString: "02",
-    title: "김치마저 직접 담그겠다는 조리원 선생님들",
+    title: "김치마저 직접 담그겠다는 조리원 선생님들 / 자체급식운영",
     story: "내 부모님이 드실 밥상이기에 완제품 반찬은 쓰지 않습니다. 김치 한 포기까지 사랑으로 직접 담가 대접합니다.",
     image: getAssetUrl('조리원사진.jpg'), // Dedication scene
     iconName: "ChefHat"
@@ -96,7 +96,7 @@ export const PROGRAMS: ProgramItem[] = [
     id: "prog-05",
     numString: "05",
     title: "목욕실에서 피어나는 우리들만의 비밀 이야기",
-    story: "정기적인 이미용으로 예쁘게 단장하는 날! 따뜻한 샤워실에서 선생님과 손잡고 도란도란 나누는 정겨운 대화 속에 어르신과의 사랑이 더 깊어집니다.",
+    story: "정기적인 이미용은 물론 따뜻한 샤워실에서 주기적으로 목욕샤워도 도와드리고 있습니다. 나도 모르게 소대변 실수를 하실 수 있는 어르신을 위해서 세탁기와 건조기도 구비하고 있습니다.",
     image: getAssetUrl('샤워.jpg'),
     iconName: "Bath"
   },

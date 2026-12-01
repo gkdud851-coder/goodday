@@ -103,7 +103,7 @@ export default function App() {
         <div className="space-y-3 border-t border-neutral-200 pt-6">
           <div className="flex justify-between text-xs font-medium text-neutral-500">
             <span>설립 연도</span>
-            <span className="font-bold text-neutral-800">2018년 (8주년 돌봄)</span>
+            <span className="font-bold text-neutral-800">2017.07.04 (9주년 돌봄)</span>
           </div>
           <div className="flex justify-between text-xs font-medium text-neutral-500">
             <span>요양평가 최고 등급</span>
@@ -263,6 +263,38 @@ export default function App() {
               </span>
             </div>
           </div>
+
+          {/* Elder Centered Headline & Anniversary Value Block */}
+          <div className="mt-14 mb-6">
+            <h3 className="text-lg font-extrabold text-neutral-950 tracking-tight leading-snug font-serif-emotional border-l-4 border-amber-500 pl-3">
+              우리 센터의 주인공은 어르신입니다.
+            </h3>
+          </div>
+
+          <div className="rounded-3xl overflow-hidden shadow-md border border-neutral-100 aspect-video relative group bg-neutral-100">
+            <img 
+              src={CONTACT_INFO.anniversaryPhoto} 
+              alt="어르신의 주년을 온정을 담아 축하해 드리는 행복한 굿데이케어센터 모습" 
+              className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+              referrerPolicy="no-referrer"
+            />
+            <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/75 via-transparent to-transparent p-4 flex items-center justify-between">
+              <p className="text-xs font-bold text-white">굿데이 어르신 감사 기념 잔치</p>
+              <span className="px-2 py-1 bg-amber-500 text-white text-[9px] font-black rounded-sm shadow-xs">
+                실제 돌봄의 가치
+              </span>
+            </div>
+          </div>
+
+          <div className="mt-4 rounded-2xl bg-amber-50/70 border border-amber-900/10 p-5 space-y-3 text-center shadow-xs">
+            <p className="text-[13px] font-bold text-neutral-900 leading-relaxed font-serif-emotional">
+              저희는 단 한 번도 센터를 위한 주년 행사를 열거나 자축한 적이 없습니다.
+            </p>
+            <div className="w-8 h-[1px] bg-amber-500/30 mx-auto" />
+            <p className="text-xs text-neutral-600 leading-relaxed text-start">
+              오히려 저희가 집중한 것은 오직 어르신의 1주년, 2주년, 3주년을 축하해 드리는 일이었습니다. 저희 센터의 주인공은 오직 어르신들이고, 저희 센터의 자랑은 오직 선생님들이기 때문입니다.
+            </p>
+          </div>
         </section>
 
         {/* Decorative Light Wave Divider */}
@@ -294,7 +326,7 @@ export default function App() {
           </div>
         </section>
 
-        {/* 4. RETENTION & ACHIEVEMENTS PANEL (8년의 성과, 그러나 주인공은 어르신) */}
+        {/* 4. RETENTION & ACHIEVEMENTS PANEL (9년의 성과, 그러나 주인공은 어르신) */}
         <section id="achievements-section" className="py-16 bg-neutral-950 text-white px-6 relative overflow-hidden">
           {/* Subtle elegant backdrop mesh glow */}
           <div className="absolute -top-32 -left-32 w-80 h-80 bg-emerald-700/10 rounded-full blur-[90px] pointer-events-none" />
@@ -304,13 +336,13 @@ export default function App() {
             <div className="text-center mb-10 space-y-2">
               <span className="text-xs font-black tracking-widest text-amber-400 uppercase">Our Milestones</span>
               <h2 className="text-lg font-bold text-white leading-snug font-serif-emotional tracking-tight">
-                8년의 정직한 걸음, 주위에서 인정한 굿데이
+                9년의 정직한 걸음, 주위에서 인정한 굿데이
               </h2>
               <div className="w-10 h-[1.5px] bg-amber-400/50 mx-auto mt-3" />
             </div>
 
             {/* Achievements layout column */}
-            <div className="space-y-4 mb-12">
+            <div className="space-y-4">
               {ACHIEVEMENTS.map((item, index) => (
                 <div 
                   key={item.id} 
@@ -324,40 +356,6 @@ export default function App() {
                   </p>
                 </div>
               ))}
-            </div>
-
-            {/* Touch-down emotional statement with custom box */}
-            <div className="rounded-3xl bg-white/[0.03] border border-white/[0.08] overflow-hidden shadow-xl p-5.5 space-y-4">
-              <div className="text-center">
-                <span className="inline-block px-3 py-1 bg-amber-400 text-neutral-950 text-[9px] font-black rounded-md tracking-wider uppercase">
-                  실제 돌봄의 가치
-                </span>
-              </div>
-              
-              {/* Heartwarming Anniversary Event Image with beautiful border */}
-              <div className="rounded-2xl overflow-hidden aspect-video border border-white/10 shadow-md relative group bg-neutral-900/40">
-                <img 
-                  src={CONTACT_INFO.anniversaryPhoto} 
-                  alt="어르신의 주년을 온정을 담아 축하해 드리는 행복한 굿데이케어센터 모습" 
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  referrerPolicy="no-referrer"
-                />
-                <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/85 via-black/45 to-transparent p-3 text-left">
-                  <p className="text-[10px] font-extrabold text-amber-300">굿데이 어르신 감사 기념 잔치</p>
-                </div>
-              </div>
-
-              <div className="space-y-3.5 text-center pt-1.5">
-                <p className="text-[13px] font-bold text-[#fefefa] leading-relaxed font-serif-emotional">
-                  저희는 단 한 번도 센터를 위한 주년 행사를 열거나 자축한 적이 없습니다.
-                </p>
-                
-                <div className="w-8 h-[0.5px] bg-amber-400/20 mx-auto" />
-                
-                <p className="text-xs text-neutral-300 leading-relaxed font-normal text-start">
-                  오히려 저희가 집중한 것은 오직 어르신의 1주년, 2주년, 3주년을 축하해 드리는 일이었습니다. 저희 센터의 주인공은 오직 어르신들이고, 저희 센터의 자랑은 오직 선생님들이기 때문입니다.
-                </p>
-              </div>
             </div>
           </div>
         </section>
