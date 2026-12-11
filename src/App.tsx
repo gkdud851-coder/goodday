@@ -202,7 +202,7 @@ export default function App() {
 
               {/* 공단 평가 결과 이미지 (왼쪽 핵심 점수 확대 + 가로 스크롤로 세부 항목 확인 가능) */}
               <div>
-                <div className="w-full rounded-2xl bg-[#D9D5CE] border border-neutral-200 overflow-x-auto">
+                <div className="w-full rounded-2xl bg-white border border-neutral-200 overflow-x-auto">
                   <img
                     src={CENTER_SELECTION_PHOTOS.evaluationPhoto}
                     alt="장기요양기관 평가 A등급 (최우수)"

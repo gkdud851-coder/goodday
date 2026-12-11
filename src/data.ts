@@ -50,7 +50,7 @@ export const BRAND_STORY = {
 };
 
 export const CENTER_SELECTION_PHOTOS = {
-  evaluationPhoto: getAssetUrl('평가.png'),
+  evaluationPhoto: getAssetUrl('평가사진.jpg'),
   teachersPhoto: getAssetUrl('존경하는선생님들.jpg')
 };
 
