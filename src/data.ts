@@ -50,6 +50,7 @@ export const BRAND_STORY = {
 };
 
 export const CENTER_SELECTION_PHOTOS = {
+  evaluationPhoto: getAssetUrl('평가.png'),
   teachersPhoto: getAssetUrl('존경하는선생님들.jpg')
 };
 
@@ -121,7 +122,7 @@ export const PROGRAMS: ProgramItem[] = [
     ],
     boldPhrases: ["김치 한 포기까지 사랑으로 직접 담가", "어르신들의 선호조사"],
     image: getAssetUrl('조리원사진.jpg'),
-    collageImages: [
+    labeledSlides: [
       { image: getAssetUrl('조리원사진.jpg'), label: "조리 사진" },
       { image: getAssetUrl('선호도조사.png'), label: "선호조사지 사진" }
     ],
@@ -161,9 +162,9 @@ export const PROGRAMS: ProgramItem[] = [
     ],
     boldPhrases: ["박수 치고 노래 부르며", "우리 선생님들이 직접 대본을 쓰고 분장을 하며"],
     image: getAssetUrl('노래교실.jpg'),
-    collageImages: [
-      { image: getAssetUrl('노래교실.jpg'), label: "노래교실 사진" },
-      { image: getAssetUrl('마당극.jpg'), label: "마당극 사진" }
+    labeledSlides: [
+      { image: getAssetUrl('노래교실.jpg'), label: "노래교실" },
+      { image: getAssetUrl('마당극.jpg'), label: "마당극" }
     ],
     iconName: "Music"
   },

@@ -202,16 +202,15 @@ export default function App() {
                 </p>
               </div>
 
-              {/* 빈 사진 자리: 공단 평가 결과 이미지 (4:3, 카드 너비 꽉 차게, 넣은 이미지는 object-contain으로 전체 보이기) */}
+              {/* 공단 평가 결과 이미지 (왼쪽 핵심 점수 확대 + 가로 스크롤로 세부 항목 확인 가능) */}
               <div>
-                <div
-                  data-photo-placeholder="공단 평가 결과 이미지"
-                  className="aspect-[4/3] w-full rounded-2xl bg-neutral-100 border-2 border-dashed border-neutral-300 flex items-center justify-center p-4 overflow-hidden"
-                >
-                  {/* 실제 이미지 삽입 시 className="w-full h-full object-contain" 적용 */}
-                  <span className="text-[14px] font-medium text-neutral-500 text-center">
-                    공단 평가 결과 이미지
-                  </span>
+                <div className="w-full rounded-2xl bg-[#D9D5CE] border border-neutral-200 overflow-x-auto">
+                  <img
+                    src={CENTER_SELECTION_PHOTOS.evaluationPhoto}
+                    alt="장기요양기관 평가 A등급 (최우수)"
+                    className="w-[800px] max-w-none h-auto block"
+                    referrerPolicy="no-referrer"
+                  />
                 </div>
                 <p className="text-[14px] text-[#2b2620] font-medium text-center mt-2.5">
                   장기요양기관 평가 A등급 (최우수)

@@ -279,6 +279,11 @@ export default function ProgramCard({ program }: ProgramCardProps) {
                   />
                 ))}
               </div>
+              {program.collageCaption && (
+                <p className="mt-1 text-[14px] font-bold text-[#b85a0a] text-center">
+                  {program.collageCaption}
+                </p>
+              )}
             </div>
           </div>
         ) : hasSlides ? (
