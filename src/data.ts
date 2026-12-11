@@ -144,7 +144,7 @@ export const PROGRAMS: ProgramItem[] = [
   {
     id: "prog-04",
     numString: "04",
-    title: "목욕실에서 피어나는 우리들만의 비밀 이야기",
+    title: "샤워목욕/이미용서비스",
     paragraphs: [
       "정기적인 이미용은 물론 따뜻한 샤워실에서 주기적으로 목욕샤워도 도와드리고 있습니다. 나도 모르게 소대변 실수를 하실 수 있는 어르신을 위해서 세탁기와 건조기도 구비하고 있습니다."
     ],
@@ -155,16 +155,16 @@ export const PROGRAMS: ProgramItem[] = [
   {
     id: "prog-05",
     numString: "05",
-    title: "토요일엔 노래교실, 때로는 선생님들의 마당극",
+    title: "토요일엔 노래교실, 갈고닦은 실력을 뽐내는 노래자랑대회",
     paragraphs: [
       "주말이라고 집에서 적적하게 계시지 않도록 마이크를 쥐어드립니다. 박수 치고 노래 부르며 일주일 치 스트레스를 시원하게 날리는 시간입니다.",
-      "외부 강사의 뻔한 공연 대신, 우리 선생님들이 직접 대본을 쓰고 분장을 하며 온몸을 던져 어르신들께 배꼽 빠지는 웃음을 선물합니다."
+      "노래교실에서 갈고닦은 실력을 뽐내는 노래자랑대회도 열려, 어르신들이 무대의 주인공이 되어 신나게 즐기십니다."
     ],
-    boldPhrases: ["박수 치고 노래 부르며", "우리 선생님들이 직접 대본을 쓰고 분장을 하며"],
+    boldPhrases: ["박수 치고 노래 부르며", "노래자랑대회"],
     image: getAssetUrl('노래교실.jpg'),
     labeledSlides: [
-      { image: getAssetUrl('노래교실.jpg'), label: "노래교실" },
-      { image: getAssetUrl('마당극.jpg'), label: "마당극" }
+      { image: getAssetUrl('노래교실.jpg'), label: "토요 노래교실" },
+      { image: "/assets/aistudio/_____bce8a56d.jpg", label: "노래자랑대회" }
     ],
     iconName: "Music"
   },
@@ -173,17 +173,20 @@ export const PROGRAMS: ProgramItem[] = [
     numString: "06",
     title: "1년 내내 잔칫날",
     paragraphs: [
-      "생신잔치, 어버이날 카네이션, 운동회, 나들이, 그리고 어르신의 1주년, 2주년, 3주년 잔치까지.",
+      "생신잔치, 어버이날 카네이션, 운동회, 나들이, 어르신 웅변대회, 그리고 어르신의 1주년, 2주년, 3주년 잔치까지.",
+      "외부 강사의 뻔한 공연 대신, 우리 선생님들이 직접 대본을 쓰고 분장을 하며 온몸을 던져 어르신들께 배꼽 빠지는 웃음을 선물합니다.",
       "저희는 단 한 번도 센터를 위한 주년 행사를 열거나 자축한 적이 없습니다. 저희 센터의 주인공은 오직 어르신들이기 때문입니다."
     ],
-    boldPhrases: ["어르신의 1주년, 2주년, 3주년 잔치", "주인공은 오직 어르신들"],
+    boldPhrases: ["우리 선생님들이 직접 대본을 쓰고 분장을 하며", "어르신의 1주년, 2주년, 3주년 잔치", "주인공은 오직 어르신들"],
     image: getAssetUrl('생신잔치.jpg'),
     labeledSlides: [
       { image: getAssetUrl('생신잔치.jpg'), label: "생신잔치" },
       { image: getAssetUrl('어버이날.jpg'), label: "어버이날 카네이션" },
       { image: getAssetUrl('주년행사선물.jpg'), label: "어르신 주년 잔치" },
       { image: getAssetUrl('운동회.jpg'), label: "가을 운동회" },
-      { image: getAssetUrl('나들이.jpg'), label: "계절 나들이" }
+      { image: getAssetUrl('나들이.jpg'), label: "계절 나들이" },
+      { image: "/assets/aistudio/_____d8133841.jpg", label: "어르신 웅변대회" },
+      { image: getAssetUrl('마당극.jpg'), label: "선생님들의 마당극" }
     ],
     iconName: "Sparkles"
   }

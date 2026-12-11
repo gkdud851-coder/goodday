@@ -175,8 +175,6 @@ export default function App() {
           </div>
         </section>
 
-        {/* Section Divider */}
-        <div className="h-4 bg-[#F3EFE6]" />
 
         {/* 3. 어떤 센터를 골라야 할까요? */}
         <section id="choose-center-section" className="py-14 bg-[#FDFBF7] px-6">
@@ -263,8 +261,6 @@ export default function App() {
           </div>
         </section>
 
-        {/* Section Divider */}
-        <div className="h-4 bg-[#F3EFE6]" />
 
         {/* 4. 그 공간에서, 부모님의 하루 */}
         <section id="daily-schedule-section" className="py-14 bg-[#FDFBF7] px-6">
@@ -343,8 +339,6 @@ export default function App() {
           </p>
         </section>
 
-        {/* Section Divider */}
-        <div className="h-4 bg-[#F3EFE6]" />
 
         {/* 5. 어르신 중심의 6가지 특별 프로그램 */}
         <section id="programs-section" className="py-14 bg-[#FDFBF7] px-6">
@@ -368,8 +362,6 @@ export default function App() {
           </div>
         </section>
 
-        {/* Section Divider */}
-        <div className="h-4 bg-[#F3EFE6]" />
 
         {/* 6. 영상으로 먼저 만나 보세요 + 7. 자주 묻는 질문 (여백 없이 바로 붙임) */}
         <section id="video-and-faq-section" className="py-12 bg-[#FDFBF7] px-6">
@@ -479,8 +471,6 @@ export default function App() {
           </div>
         </section>
 
-        {/* Section Divider */}
-        <div className="h-4 bg-[#F3EFE6]" />
 
         {/* 8. 상담 + 오시는 길 (기존 Fast Response 수정) */}
         <section id="cta-contact-section" className="py-14 bg-[#FDFBF7] px-6 border-b border-dashed border-amber-900/15">
@@ -539,16 +529,25 @@ export default function App() {
           </div>
 
           {/* Address Card */}
-          <div className="mt-7 bg-white rounded-2xl p-5 border border-neutral-200/80 shadow-xs text-left space-y-2 text-[16px] leading-[1.7] text-[#2b2620]">
-            <h3 className="text-[19px] font-bold text-[#2b2620] mb-1">
+          <div className="mt-7 bg-white rounded-2xl p-5 border border-neutral-200/80 shadow-xs text-left space-y-3 text-[16px] leading-[1.7] text-[#2b2620]">
+            <h3 className="text-[19px] font-bold text-[#2b2620]">
               오시는 길
             </h3>
-            <p className="font-bold">
-              대전 중구 계백로 1625 벽산빌딩 9층 (유천동)
-            </p>
-            <p>[가까운 표지] 옆 건물입니다.</p>
-            <p>주차: [가능 여부]</p>
-            <p>견학 예약: 월~토 오전 10:30~11:30 · 오후 2:00~4:00</p>
+
+            <div className="aspect-[4/3] w-full rounded-xl overflow-hidden border border-neutral-200 bg-neutral-100">
+              <img
+                src="/assets/aistudio/KakaoTalk_20250702_133624840_05_5b137a2d.jpg"
+                alt="굿데이케어센터 벽산빌딩 외관 및 입구"
+                className="w-full h-full object-cover scale-[1.45] origin-[56%_66%]"
+              />
+            </div>
+
+            <div className="space-y-1.5 pt-1">
+              <p className="font-bold">
+                대전 중구 계백로 1625 벽산빌딩 9층 (유천동)
+              </p>
+              <p>주차: 가능 (건물 지하 4층까지)</p>
+            </div>
           </div>
         </section>
 
